@@ -2,7 +2,7 @@
 
 Let's Cook is a modern web application built with React, designed to provide an engaging and user-friendly cooking experience. Explore the project through a clean interface, responsive layouts, and modern frontend technologies.
 
-🚀 **[Live Demo](https://ahmed-elrefaeia.github.io/Let-s-Cook/)**
+🚀 **[Live Demo](let-s-cook-murex.vercel.app)**
 
 💻 **[GitHub Repository](https://github.com/Ahmed-ElRefaeiA/Let-s-Cook)**
 
