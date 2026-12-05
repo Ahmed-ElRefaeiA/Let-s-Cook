@@ -98,14 +98,6 @@ Then open the local URL that Vite prints in the terminal (usually `http://localh
 | `npm run preview` | Preview the production build locally |
 | `npm run lint` | Check the code with ESLint |
  
-## 🗺️ Roadmap
- 
-- [ ] Real recipe data (for example from a recipe API)
-- [ ] Recipe search and category filters
-- [ ] Recipe details page
-- [ ] Favorites list
-- [ ] Working contact and newsletter forms
-- [ ] Dark / light theme toggle
  
 ## 🤝 Contributing
  
